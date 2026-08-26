@@ -35,7 +35,7 @@ public class Main {
         System.out.println("На каждого ученика рассчитано " + sheetsEveryStudents + " листов бумаги");
         System.out.println();
 
-        System.out.println("Задача №5");
+        System.out.println("Задача №4");
         short oneCycle = 16 / 2;
         int cycle20Min = 20;
         int cycle1DayInMin = 24 * 60;
@@ -46,6 +46,14 @@ public class Main {
         System.out.println("За " + cycle3DaysInMin + "  машина произвела " + oneCycle * cycle3DaysInMin);
         System.out.println("За " + cycle3DaysInMin + "  машина произвела " + oneCycle * cycle3DaysInMin);
         System.out.println("За " + cycle1MonthInMin + "  машина произвела " + oneCycle * cycle1MonthInMin);
+        System.out.println();
+
+        System.out.println("Задача №5");
+        byte allCans = 120;
+        byte oneRoom = 120 / (2 + 4);
+        int whiteCans = oneRoom * 2;
+        int brownCans = oneRoom * 4;
+        System.out.println("В школе, где " + oneRoom + " классов, нужно " + whiteCans + " банок белой краски и " + brownCans + " коричневой краски");
         System.out.println();
 
         System.out.println("Задача №6");
